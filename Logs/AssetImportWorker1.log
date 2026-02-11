@@ -1,0 +1,611 @@
+Unity Editor version:    2022.3.62f3c1 (1623fc0bbb97)
+Branch:                  2022.3/china_unity/release
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 14.6.1 (Build 23G93)
+Darwin version:          23.6.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        18432 MB
+Using pre-set license
+Pro License: YES
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+/Users/youku/Desktop/MyProject/GameBlock
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+53820
+Successfully changed project path to: /Users/youku/Desktop/MyProject/GameBlock
+/Users/youku/Desktop/MyProject/GameBlock
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [8326139712]  Target information:
+
+Player connection [8326139712]  * "[IP] 10.20.1.38 [Port] 0 [Flags] 2 [Guid] 769267345 [EditorId] 769267345 [Version] 1048832 [Id] OSXEditor(0,youkudeMacBook-Pro-2.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8326139712]  * "[IP] 10.20.202.28 [Port] 0 [Flags] 2 [Guid] 769267345 [EditorId] 769267345 [Version] 1048832 [Id] OSXEditor(0,youkudeMacBook-Pro-2.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8326139712] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8326139712] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+Refreshing native plugins compatible for Editor in 27.59 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f3c1 (1623fc0bbb97)
+[Subsystems] Discovering subsystems at path /Applications/Unity/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/youku/Desktop/MyProject/GameBlock/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+ preferred device: Apple M3 Pro (high power)
+Metal devices available: 1
+0: Apple M3 Pro (high power)
+Using device Apple M3 Pro (high power)
+Initializing Metal device caps: Apple M3 Pro
+Initialize mono
+Mono path[0] = '/Applications/Unity/Unity.app/Contents/Managed'
+Mono path[1] = '/Applications/Unity/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Unity.app/Contents/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56218
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.000811 seconds.
+- Loaded All Assemblies, in  0.173 seconds
+Native extension for OSXStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.123 seconds
+Domain Reload Profiling: 296ms
+	BeginReloadAssembly (51ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (74ms)
+		LoadAssemblies (51ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (72ms)
+			TypeCache.Refresh (72ms)
+				TypeCache.ScanAssembly (64ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (123ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (98ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (1ms)
+			ProcessInitializeOnLoadAttributes (68ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+TypeRef ResolutionScope not yet handled (23) for .JobQueue in image /Users/youku/Desktop/MyProject/GameBlock/Assets/ExternalDependencyManager/Editor/1.2.186/Google.PackageManagerResolver.dll
+TypeRef ResolutionScope not yet handled (23) for .JobQueue in image /Users/youku/Desktop/MyProject/GameBlock/Assets/ExternalDependencyManager/Editor/1.2.186/Google.PackageManagerResolver.dll
+TypeRef ResolutionScope not yet handled (23) for .PeriodicJob in image /Users/youku/Desktop/MyProject/GameBlock/Assets/ExternalDependencyManager/Editor/1.2.186/Google.PackageManagerResolver.dll
+- Loaded All Assemblies, in  0.284 seconds
+Native extension for OSXStandalone target not found
+Null
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Volumes/jenkins1/sharedspace/ra_2022.3/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[]) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:123)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs Line: 123)
+
+Null
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /Volumes/jenkins1/sharedspace/ra_2022.3/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[]) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:123)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs Line: 123)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetCameraProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1045)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1001)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetLightProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1052)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1002)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetTexture2DProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1066)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1003)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetTextureCubeProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1073)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1004)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetTexture3DProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1080)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1005)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetTexture2DArrayProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1087)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1006)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetTextureSpriteProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1094)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1007)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.GetProcessorHashString (System.String methodName, System.String& hashString) [0x00027] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1022 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+UnityEditor.AssetPostprocessingInternal:GetProcessorHashString(String, String&) (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1035)
+UnityEditor.AssetPostprocessingInternal:GetTexturePreProcessorsHashString() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1059)
+UnityEditor.AssetPostprocessingInternal:RefreshCustomDependencies() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:1008)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 1022)
+
+Mono: successfully reloaded assembly
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetMeshProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:707 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetAudioProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:944 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetSpeedTreeProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:994 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetPrefabProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:966 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+- Finished resetting the current domain, in  0.228 seconds
+Domain Reload Profiling: 513ms
+	BeginReloadAssembly (76ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (2ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (167ms)
+		LoadAssemblies (173ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (43ms)
+			TypeCache.Refresh (34ms)
+				TypeCache.ScanAssembly (25ms)
+			ScanForSourceGeneratedMonoScriptInfo (6ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (229ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (166ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (25ms)
+			ProcessInitializeOnLoadAttributes (114ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (2ms)
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetMeshProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:707 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetAudioProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:944 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetSpeedTreeProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:994 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetPrefabProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:966 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetMeshProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:707 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetAudioProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:944 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetSpeedTreeProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:994 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+TypeLoadException: Could not load type of field 'Google.PackageManagerResolver:analytics' (18) due to: Could not resolve type with token 01000035 from typeref (expected class 'Google.EditorMeasurement' in assembly 'Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null') assembly:Google.VersionHandlerImpl, Version=1.2.0.0, Culture=neutral, PublicKeyToken=null type:Google.EditorMeasurement member:(null)
+  at (wrapper managed-to-native) System.RuntimeType.GetMethodsByName_native(System.RuntimeType,intptr,System.Reflection.BindingFlags,System.RuntimeType/MemberListType)
+  at System.RuntimeType.GetMethodsByName (System.String name, System.Reflection.BindingFlags bindingAttr, System.RuntimeType+MemberListType listType, System.RuntimeType reflectedType) [0x0001b] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodCandidates (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.CallingConventions callConv, System.Type[] types, System.Boolean allowPrefixLookup) [0x00010] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImplCommon (System.String name, System.Int32 genericParameterCount, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.RuntimeType.GetMethodImpl (System.String name, System.Reflection.BindingFlags bindingAttr, System.Reflection.Binder binder, System.Reflection.CallingConventions callConv, System.Type[] types, System.Reflection.ParameterModifier[] modifiers) [0x00000] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Type.GetMethod (System.String name, System.Reflection.BindingFlags bindingAttr) [0x0000e] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal+<>c__DisplayClass58_0.<ImplementsAnyOfTheses>b__0 (System.String method) [0x00000] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at System.Linq.Enumerable+WhereListIterator`1[TSource].MoveNext () [0x00037] in <f367b0900b7840e793855f583f113b6e>:0 
+  at System.Collections.Generic.List`1[T].AddEnumerable (System.Collections.Generic.IEnumerable`1[T] enumerable) [0x00059] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at System.Collections.Generic.List`1[T]..ctor (System.Collections.Generic.IEnumerable`1[T] collection) [0x00062] in <cac1dea318b4499fb9eaf77618617c23>:0 
+  at UnityEditor.AssetPostprocessingInternal.ImplementsAnyOfTheses (System.Type type, System.Collections.Generic.IEnumerable`1[T] methods, System.Collections.Generic.List`1[System.String]& usedMethods) [0x0000e] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:591 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedPostprocessorTypes (System.Type importer, System.Collections.Generic.Dictionary`2[TKey,TValue] postprocessorMethodsByImporterType, System.String[] defaultMethods, System.Collections.Generic.Dictionary`2[TKey,TValue] cache) [0x00086] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:687 
+  at UnityEditor.AssetPostprocessingInternal.GetSortedStaticPostprocessorTypes (System.Type importer) [0x00010] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:656 
+  at UnityEditor.AssetPostprocessingInternal.GetPrefabProcessorsHashString () [0x00015] in /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs:966 
+
+(Filename: /Volumes/jenkins1/sharedspace/ra_2022.3/Editor/Mono/AssetPostprocessor.cs Line: 591)
+
+Launching external process: /Applications/Unity/Unity.app/Contents/Tools/UnityShaderCompiler
+Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Refreshing native plugins compatible for Editor in 5.06 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2463 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 13 unused Assets / (44.3 KB). Loaded Objects now: 2947.
+Memory consumption went from 113.5 MB to 113.5 MB.
+Total: 2.077208 ms (FindLiveObjects: 0.080833 ms CreateObjectMapping: 0.022292 ms MarkObjects: 1.906250 ms  DeleteObjects: 0.067291 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:AudioImporter_EditorPlatform: 3918e3fc78b5a79bad01e8451be0beb8 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-osx-AVFoundation: e770b220cccbd017edd2c1fefb359320 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+========================================================================
+Received Import Request.
+  Time since last request: 813708.951041 seconds.
+  path: Assets/BlockPuzzleGameToolkit/TutorialInfo/Readme.asset
+  artifactKey: Guid(e827da6147c37d6498459c04c83b9142) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BlockPuzzleGameToolkit/TutorialInfo/Readme.asset using Guid(e827da6147c37d6498459c04c83b9142) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '26f51c839a14afd51ef1b073652b187e') in 0.006429 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
